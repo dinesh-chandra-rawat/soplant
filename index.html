@@ -1,0 +1,2001 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="home.css">
+    <link rel="stylesheet" href="common.css">
+    <link rel="icon" href="images/logo/logo icon.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css" integrity="sha512-MV7K8+y+gLIBoVD59lQIYicR65iaqukzvf/nwasF0nqhPay5w/9lJmVM2hMDcnK1OnMGCdVK+iQrJ7lzPJQd1w==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-regular-rounded/css/uicons-regular-rounded.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-GLhlTQ8iRABdZLl6O3oVMWSktQOp6b7In1Zl3/Jr59b6EGGoI1aFkw7cmDA6j6gD" crossorigin="anonymous">
+
+    <!-- OWL Slider CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <!-- OWL Slider CSS -->
+
+    <!-- Flip-clock CSS -->
+    <link rel="stylesheet" href="css/flip-clock.css">
+    <!-- Flip-clock CSS -->
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.3/jquery.min.js"></script>
+
+    <!-- JQuery CDN -->
+    <script src="./js/vendor/jquery-3.6.3.min.js"></script>
+    <!-- JQuery CDN -->
+
+    <!-- flip-clock cdn -->
+    <script src="assets/script.js"></script>
+    <!-- flip-clock cdn -->
+
+    <title>SolPlant</title>
+
+</head>
+<body>
+    <body>
+    <!-- Navbar section Start -->
+    <nav>
+      <div class="top_nav">
+        <div class="container">
+          <div class="d-flex align-items-center justify-content-between">
+            <ul>
+              <li>
+                <i class="fa-solid fa-phone-volume"></i>
+                <span>00440012345678</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-envelope"></i>
+                <a href="mailto:example@example.com">example@example.com</a>
+              </li>
+            </ul>
+
+            <ul>
+              <li>
+                <a href="https://facebook.com/"><i class="fa-brands fa-facebook-f"></i></a>
+              </li>
+
+              <li>
+                <a href="https://twitter.com/"><i class="fa-brands fa-twitter"></i></a>
+              </li>
+
+              <li>
+                <a href="https://instagram.com/"><i class="fa-brands fa-instagram"></i></a>
+              </li>
+              <li>
+                <a href="https://linkedin.com/"><i class="fa-brands fa-linkedin-in"></i></a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="nav_wrapper">
+        <div class="navbar">
+          <div class="container">
+            <div class="d-flex w-100 align-items-center justify-content-between">
+              <div class="logo">
+                <a href="/">
+                  <img class="img-fluid" src="./images/logo.png" alt="">
+                </a>
+              </div>
+
+              <div class="menus">
+                <ul class="menu">
+                  <li>
+                    <a href="#">
+                      Home <i class="fa-solid fa-chevron-down"></i>
+                    </a>
+
+                    <ul class="dropdown">
+                      <a href="/">
+                        <li>Home 1</li>
+                      </a>
+                      <a href="/index2">
+                        <li>Home 2</li>
+                      </a>
+                    </ul>
+                  </li>
+                  <li><a href="/about-us"> About Us </a></li>
+                  <li>
+                    <a href="#">
+                      Page <i class="fa-solid fa-chevron-down"></i>
+                    </a>
+
+                    <ul class="dropdown">
+                      <a href="/cart">
+                        <li>Cart</li>
+                      </a>
+                      <a href="/changepassword">
+                        <li>Change Password</li>
+                      </a>
+                      <a href="/login">
+                        <li>Login</li>
+                      </a>
+                      <a href="/order-details">
+                        <li>Order Details</li>
+                      </a>
+                      <a href="/order-summery">
+                        <li>Order Summery</li>
+                      </a>
+                      <a href="/order-tacking">
+                        <li>Order Tracking</li>
+                      </a>
+                      <a href="/payment">
+                        <li>Payment</li>
+                      </a>
+                      <a href="/profile">
+                        <li>Profile</li>
+                      </a>
+                      <a href="/signup">
+                        <li>Sign Up</li>
+                      </a>
+                    </ul>
+                  </li>
+                  <li><a href="/product"> Product </a></li>
+                  <li><a href="/blog"> Blog </a></li>
+                  <li><a href="/contact"> Contact Us </a></li>
+                </ul>
+
+                <ul class="options">
+                  <li onclick="openSearchBar()">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                  </li>
+                  <a href="/cart">
+                    <li>
+                      <i class="fa-solid fa-cart-shopping"></i>
+
+                      <div class="qty">3</div>
+                    </li>
+                  </a>
+
+                  <a href="/profile">
+                    <li><i class="fa-solid fa-user"></i></li>
+                  </a>
+
+                  <li>
+                    <div class="hamburger" id="hamburger-1">
+                      <span class="line"></span>
+                      <span class="line"></span>
+                      <span class="line"></span>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="nav_overlay"></div>
+
+      <div class="mobile_nav">
+        <div id="mobile_nav_wrapper" class="wrapper">
+          <div class="logo">
+            <img class="img-fluid" src="./images/logo2.png" alt="">
+          </div>
+
+          <div class="accordion_wrapper">
+            <div class="accordion">
+              <div class="heading">
+                <h3 class="heading3">Home</h3>
+              </div>
+              <div class="contents">
+                <a href="/">
+                  <h3 class="heading3">Home1</h3>
+                </a>
+                <a href="/index2">
+                  <h3 class="heading3">Home2</h3>
+                </a>
+              </div>
+              <a href="/product">
+                <h3 class="heading3">Product</h3>
+              </a>
+              <a href="/blog">
+                <h3 class="heading3">Blog</h3>
+              </a>
+              <a href="/contact">
+                <h3 class="heading3">Contact Us</h3>
+              </a>
+
+              <div class="heading">
+                <h3 class="heading3">Pages</h3>
+              </div>
+              <div class="contents">
+                <a href="/cart">
+                  <h3 class="heading3">Cart</h3>
+                </a>
+                <a href="/changepassword">
+                  <h3 class="heading3">Change Password</h3>
+                </a>
+                <a href="/login">
+                  <h3 class="heading3">Login</h3>
+                </a>
+                <a href="/order-details">
+                  <h3 class="heading3">Order Details</h3>
+                </a>
+                <a href="/order-summery">
+                  <h3 class="heading3">Order Summery</h3>
+                </a>
+                <a href="/order-tacking">
+                  <h3 class="heading3">Order Tracking</h3>
+                </a>
+                <a href="/payment">
+                  <h3 class="heading3">Payment</h3>
+                </a>
+                <a href="/profile">
+                  <h3 class="heading3">Profile</h3>
+                </a>
+                <a href="/signup">
+                  <h3 class="heading3">Sign Up</h3>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="close-button">
+            <i class="fa-solid fa-xmark"></i>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <!-- Navbar section Start -->
+
+    <section id="hero">
+      <div class="hero-image owl-carousel owl-theme owl-loaded owl-drag">       
+              <div class="owl-stage-outer"><div class="owl-stage" style="transform: translate3d(-5433px, 0px, 0px); transition: 2s; width: 12679px;"><div class="owl-item cloned" style="width: 1781.25px; margin-right: 30px;"><div>
+          <img src="images/hero-2.png" alt="">
+        </div></div><div class="owl-item cloned" style="width: 1781.25px; margin-right: 30px;"><div>
+          <img src="images/hero-3.png" alt="">
+        </div></div><div class="owl-item" style="width: 1781.25px; margin-right: 30px;"><div>
+          <img src="images/hero-1.png" alt="">
+        </div></div><div class="owl-item active" style="width: 1781.25px; margin-right: 30px;"><div>
+          <img src="images/hero-2.png" alt="">
+        </div></div><div class="owl-item" style="width: 1781.25px; margin-right: 30px;"><div>
+          <img src="images/hero-3.png" alt="">
+        </div></div><div class="owl-item cloned" style="width: 1781.25px; margin-right: 30px;"><div>
+          <img src="images/hero-1.png" alt="">
+        </div></div><div class="owl-item cloned" style="width: 1781.25px; margin-right: 30px;"><div>
+          <img src="images/hero-2.png" alt="">
+        </div></div></div></div><div class="owl-nav"><button type="button" role="presentation" class="owl-prev"><span aria-label="Previous">‹</span></button><button type="button" role="presentation" class="owl-next"><span aria-label="Next">›</span></button></div><div class="owl-dots disabled"></div></div>
+
+      <div class="hero-text-wrapper container">
+        <div class="hero-card">
+          <div class="hero-text">
+            <p class="heading-1">Summer Collection 2023</p>
+            <p class="heading-2">Plants Gonna Make People Happy</p>
+            <div class="hero-button">
+              <a href="/product">
+                <button class="button-1">Shop Now</button>
+              </a>
+              <button class="button-2">
+                <a href="/">Explore Now</a>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="selling">
+      <div class="container">
+        <div class="selling-top">
+          <div class="selling-img marg-d-30">
+            <div class="selling-wrap">
+              <img src="images/home/selling/best-selling.png" alt="" class="">
+              <div class="selling-card-text-1">
+                <p class="heading-3">Get 50% Off</p>
+                <p class="heading-4">Best Selling</p>
+                <button class="button-1">
+                  <a href="/product">Shop Now</a>
+                </button>
+              </div>
+              <div class="selling-overlay"></div>
+            </div>
+          </div>
+
+          <div class="selling-duo">
+            <div class="selling-img marg-30">
+              <div class="selling-wrap">
+                <img src="images/home/selling/image.png" class="" alt="">
+                <div class="selling-card-text-2">
+                  <p class="heading-4">Big Saving</p>
+                  <p class="heading-3">Flat 50% Off</p>
+                </div>
+                <div class="selling-overlay"></div>
+              </div>
+            </div>
+
+            <div class="selling-img">
+              <div class="selling-wrap">
+                <img src="images/home/selling/summer-pots.png" alt="">
+                <div class="selling-card-text-3">
+                  <p class="heading-5">Summer's Pots</p>
+                </div>
+                <div class="selling-overlay"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="selling-bottom">
+          <div class="selling-duo">
+            <div class="selling-img marg-30">
+              <div class="selling-wrap">
+                <img src="images/home/selling/quality-products.png" alt="">
+                <div class="selling-card-text-4">
+                  <p class="heading-5">Quality Product</p>
+                </div>
+                <div class="selling-overlay"></div>
+              </div>
+            </div>
+            <div class="selling-img marg-d-30">
+              <div class="selling-wrap">
+                <img src="images/home/selling/green-plants.png" alt="">
+                <div class="selling-card-text-5">
+                  <p class="heading-4">Green Plants</p>
+                  <p class="heading-3">Flat 50% Off</p>
+                </div>
+                <div class="selling-overlay"></div>
+              </div>
+            </div>
+          </div>
+          <div class="selling-img">
+            <div class="selling-wrap">
+              <img src="images/home/selling/popular.png" class="" alt="">
+              <div class="selling-card-text-6">
+                <p class="heading-4">Popular</p>
+                <p class="heading-3">Collection of Cactus</p>
+                <button class="button-1">
+                  <a href="/product">Shop Now</a>
+                </button>
+              </div>
+              <div class="selling-overlay"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="arrival">
+      <div class="container">
+        <p class="section-heading">New Arrival</p>
+
+        <div class="arrival-head-list filters-button-group heading-8 d-flex justify-content-center">
+          <button class="card-type is-checked active" data-filter="*">
+            All
+          </button>
+          <button class="card-type" data-filter=".top-rated">Top Rated</button>
+          <button class="card-type" data-filter=".trending">Trending</button>
+          <button class="card-type" data-filter=".best-seller">
+            Best Seller
+          </button>
+        </div>
+
+        <div class="item-details row" style="position: relative; height: 954.218px;">
+          <div class="col-sm-6 col-lg-4 col-xl-3 item top-rated" style="position: absolute; left: 0px; top: 0px;">
+            <div class="product-card">
+              <div class="img-wrapper mb-20">
+                <a href="#">
+                  <img src="./images/products/1.png" alt="" class="img-fluid">
+                </a>
+                <a href="#">
+                  <img src="./images/products/3.png" alt="" class="img-fluid hovered-img">
+                </a>
+                <div class="overlay">
+                  <div class="icon-wrapper">
+                    <div class="tooltip-wrapper">
+                      <div onclick="openPopup()" class="icon">
+                        <i class="fa-regular fa-eye"></i>
+                      </div>
+                      <div class="my-tooltip">Quick View</div>
+                    </div>
+                    <div class="tooltip-wrapper">
+                      <div onclick="openCart()" class="icon">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                      </div>
+                      <div class="my-tooltip">Add to Cart</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="best-card-text">
+                <div class="best-card-star">
+                  <i class="fa-sharp fa-solid fa-star"></i>
+                  <i class="fa-sharp fa-solid fa-star"></i>
+                  <i class="fa-sharp fa-solid fa-star"></i>
+                  <i class="fa-sharp fa-solid fa-star"></i>
+                  <i class="fa-sharp fa-solid fa-star"></i>
+                </div>
+
+                <p class="card-name">
+                  <a href="/product-details">Aliquam Furniture</a>
+                </p>
+                <p class="card-price">
+                  $99.00-
+                  <span class="text-decoration-line-through">$79.20</span>
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 col-xl-3 item best-seller" style="position: absolute; left: 330px; top: 0px;">
+            <div class="product-card">
+              <div class="img-wrapper mb-20">
+                <a href="#">
+                  <img src="./images/products/2.png" alt="" class="img-fluid">
+                </a>
+                <a href="#">
+                  <img src="./images/products/4.png" alt="" class="img-fluid hovered-img">
+                </a>
+                <div class="overlay">
+                  <div class="icon-wrapper">
+                    <div class="tooltip-wrapper">
+                      <div onclick="openPopup()" class="icon">
+                        <i class="fa-regular fa-eye"></i>
+                      </div>
+                      <div class="my-tooltip">Quick View</div>
+                    </div>
+                    <div class="tooltip-wrapper">
+                      <div onclick="openCart()" class="icon">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                      </div>
+                      <div class="my-tooltip">Add to Cart</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="best-card-text">
+                <div class="best-card-star">
+                  <i class="fa-sharp fa-solid fa-star"></i>
+                  <i class="fa-sharp fa-solid fa-star"></i>
+                  <i class="fa-sharp fa-solid fa-star"></i>
+                  <i class="fa-sharp fa-solid fa-star"></i>
+                  <i class="fa-sharp fa-solid fa-star"></i>
+                </div>
+
+                <p class="card-name">
+                  <a href="/product-details">Curabitur a Purus</a>
+                </p>
+                <p class="card-price">
+                  $99.00-
+                  <span class="text-decoration-line-through">$79.20</span>
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 col-xl-3 item trending" style="position: absolute; left: 660px; top: 0px;">
+            <div class="product-card">
+              <div class="img-wrapper mb-20">
+                <a href="#">
+                  <img src="./images/products/3.png" alt="" class="img-fluid">
+                </a>
+                <a href="#">
+                  <img src="./images/products/5.png" alt="" class="img-fluid hovered-img">
+                </a>
+                <div class="overlay">
+                  <div class="icon-wrapper">
+                    <div class="tooltip-wrapper">
+                      <div onclick="openPopup()" class="icon">
+                        <i class="fa-regular fa-eye"></i>
+                      </div>
+                      <div class="my-tooltip">Quick View</div>
+                    </div>
+                    <div class="tooltip-wrapper">
+                      <div onclick="openCart()" class="icon">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                      </div>
+                      <div class="my-tooltip">Add to Cart</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="best-card-text">
+                <div class="best-card-star">
+                  <i class="fa-sharp fa-solid fa-star"></i>
+                  <i class="fa-sharp fa-solid fa-star"></i>
+                  <i class="fa-sharp fa-solid fa-star"></i>
+                  <i class="fa-sharp fa-solid fa-star"></i>
+                  <i class="fa-sharp fa-solid fa-star"></i>
+                </div>
+
+                <p class="card-name">
+                  <a href="/product-details">Convallis Quam Sit</a>
+                </p>
+                <p class="card-price">
+                  $99.00-
+                  <span class="text-decoration-line-through">$79.20</span>
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 col-xl-3 item best-seller" style="position: absolute; left: 990px; top: 0px;">
+            <div class="product-card">
+              <div class="img-wrapper mb-20">
+                <a href="#">
+                  <img src="./images/products/4.png" alt="" class="img-fluid">
+                </a>
+                <a href="#">
+                  <img src="./images/products/6.png" alt="" class="img-fluid hovered-img">
+                </a>
+                <div class="overlay">
+                  <div class="icon-wrapper">
+                    <div class="tooltip-wrapper">
+                      <div onclick="openPopup()" class="icon">
+                        <i class="fa-regular fa-eye"></i>
+                      </div>
+                      <div class="my-tooltip">Quick View</div>
+                    </div>
+                    <div class="tooltip-wrapper">
+                      <div onclick="openCart()" class="icon">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                      </div>
+                      <div class="my-tooltip">Add to Cart</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="best-card-text">
+                <div class="best-card-star">
+                  <i class="fa-sharp fa-solid fa-star"></i>
+                  <i class="fa-sharp fa-solid fa-star"></i>
+                  <i class="fa-sharp fa-solid fa-star"></i>
+                  <i class="fa-sharp fa-solid fa-star"></i>
+                  <i class="fa-sharp fa-solid fa-star"></i>
+                </div>
+
+                <p class="card-name">
+                  <a href="/product-details">Aliquam vel</a>
+                </p>
+                <p class="card-price">
+                  $99.00-
+                  <span class="text-decoration-line-through">$79.20</span>
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 col-xl-3 item top-rated" style="position: absolute; left: 0px; top: 477.109px;">
+            <div class="product-card">
+              <div class="img-wrapper mb-20">
+                <a href="#">
+                  <img src="./images/products/5.png" alt="" class="img-fluid">
+                </a>
+                <a href="#">
+                  <img src="./images/products/7.png" alt="" class="img-fluid hovered-img">
+                </a>
+                <div class="overlay">
+                  <div class="icon-wrapper">
+                    <div class="tooltip-wrapper">
+                      <div onclick="openPopup()" class="icon">
+                        <i class="fa-regular fa-eye"></i>
+                      </div>
+                      <div class="my-tooltip">Quick View</div>
+                    </div>
+                    <div class="tooltip-wrapper">
+                      <div onclick="openCart()" class="icon">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                      </div>
+                      <div class="my-tooltip">Add to Cart</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="best-card-text">
+                <div class="best-card-star">
+                  <i class="fa-sharp fa-solid fa-star"></i>
+                  <i class="fa-sharp fa-solid fa-star"></i>
+                  <i class="fa-sharp fa-solid fa-star"></i>
+                  <i class="fa-sharp fa-solid fa-star"></i>
+                  <i class="fa-sharp fa-solid fa-star"></i>
+                </div>
+
+                <p class="card-name">
+                  <a href="/product-details">Curabitur a Purus</a>
+                </p>
+                <p class="card-price">
+                  $99.00-
+                  <span class="text-decoration-line-through">$79.20</span>
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 col-xl-3 item trending" style="position: absolute; left: 330px; top: 477.109px;">
+            <div class="product-card">
+              <div class="img-wrapper mb-20">
+                <a href="#">
+                  <img src="./images/products/6.png" alt="" class="img-fluid">
+                </a>
+                <a href="#">
+                  <img src="./images/products/8.png" alt="" class="img-fluid hovered-img">
+                </a>
+                <div class="overlay">
+                  <div class="icon-wrapper">
+                    <div class="tooltip-wrapper">
+                      <div onclick="openPopup()" class="icon">
+                        <i class="fa-regular fa-eye"></i>
+                      </div>
+                      <div class="my-tooltip">Quick View</div>
+                    </div>
+                    <div class="tooltip-wrapper">
+                      <div onclick="openCart()" class="icon">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                      </div>
+                      <div class="my-tooltip">Add to Cart</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="best-card-text">
+                <div class="best-card-star">
+                  <i class="fa-sharp fa-solid fa-star"></i>
+                  <i class="fa-sharp fa-solid fa-star"></i>
+                  <i class="fa-sharp fa-solid fa-star"></i>
+                  <i class="fa-sharp fa-solid fa-star"></i>
+                  <i class="fa-sharp fa-solid fa-star"></i>
+                </div>
+
+                <p class="card-name">
+                  <a href="/product-details">Dignissim Furniture</a>
+                </p>
+                <p class="card-price">
+                  $99.00-
+                  <span class="text-decoration-line-through">$79.20</span>
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 col-xl-3 item top-rated" style="position: absolute; left: 660px; top: 477.109px;">
+            <div class="product-card">
+              <div class="img-wrapper mb-20">
+                <a href="#">
+                  <img src="./images/products/7.png" alt="" class="img-fluid">
+                </a>
+                <a href="#">
+                  <img src="./images/products/1.png" alt="" class="img-fluid hovered-img">
+                </a>
+                <div class="overlay">
+                  <div class="icon-wrapper">
+                    <div class="tooltip-wrapper">
+                      <div onclick="openPopup()" class="icon">
+                        <i class="fa-regular fa-eye"></i>
+                      </div>
+                      <div class="my-tooltip">Quick View</div>
+                    </div>
+                    <div class="tooltip-wrapper">
+                      <div onclick="openCart()" class="icon">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                      </div>
+                      <div class="my-tooltip">Add to Cart</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="best-card-text">
+                <div class="best-card-star">
+                  <i class="fa-sharp fa-solid fa-star"></i>
+                  <i class="fa-sharp fa-solid fa-star"></i>
+                  <i class="fa-sharp fa-solid fa-star"></i>
+                  <i class="fa-sharp fa-solid fa-star"></i>
+                  <i class="fa-sharp fa-solid fa-star"></i>
+                </div>
+
+                <p class="card-name">
+                  <a href="/product-details">Curabitur a Purus</a>
+                </p>
+                <p class="card-price">
+                  $99.00-
+                  <span class="text-decoration-line-through">$79.20</span>
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 col-xl-3 item best-seller" style="position: absolute; left: 990px; top: 477.109px;">
+            <div class="product-card">
+              <div class="img-wrapper mb-20">
+                <a href="#">
+                  <img src="./images/products/8.png" alt="" class="img-fluid">
+                </a>
+                <a href="#">
+                  <img src="./images/products/2.png" alt="" class="img-fluid hovered-img">
+                </a>
+                <div class="overlay">
+                  <div class="icon-wrapper">
+                    <div class="tooltip-wrapper">
+                      <div onclick="openPopup()" class="icon">
+                        <i class="fa-regular fa-eye"></i>
+                      </div>
+                      <div class="my-tooltip">Quick View</div>
+                    </div>
+                    <div class="tooltip-wrapper">
+                      <div onclick="openCart()" class="icon">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                      </div>
+                      <div class="my-tooltip">Add to Cart</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="best-card-text">
+                <div class="best-card-star">
+                  <i class="fa-sharp fa-solid fa-star"></i>
+                  <i class="fa-sharp fa-solid fa-star"></i>
+                  <i class="fa-sharp fa-solid fa-star"></i>
+                  <i class="fa-sharp fa-solid fa-star"></i>
+                  <i class="fa-sharp fa-solid fa-star"></i>
+                </div>
+
+                <p class="card-name">
+                  <a href="/product-details">Aliquam Furniture</a>
+                </p>
+                <p class="card-price">
+                  $99.00-
+                  <span class="text-decoration-line-through">$79.20</span>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- --------------------------------------------- -->
+      </div>
+      <div class="arrival-button">
+        <button class="button-1">
+          <a href="/product">See All Products</a>
+        </button>
+      </div>
+    </section>
+    <div class="square"></div>
+
+    <section id="time">
+      <div class="container">
+        <div>
+          <p class="heading-9">Here's The Skinny: Plants Bring People Joy</p>
+
+          <div class="wrapper">
+            <div class="timeClock flip-clock-container flip-example" style="--item-count: 4;">
+              <p class="flip-item-seconds">
+          <div class="flip-digit flipping">
+            <span class="flip-digit-next" data-digit="6"></span>
+            <span class="flip-digit-current" data-digit="7"></span>
+          </div>
+          <div class="flip-digit flipping">
+            <span class="flip-digit-next" data-digit="1"></span>
+            <span class="flip-digit-current" data-digit="1"></span>
+          </div>
+        </p>
+              <p class="flip-item-minutes">
+          <div class="flip-digit">
+            <span class="flip-digit-next" data-digit="4"></span>
+            <span class="flip-digit-current" data-digit="5"></span>
+          </div>
+          <div class="flip-digit">
+            <span class="flip-digit-next" data-digit="1"></span>
+            <span class="flip-digit-current" data-digit="1"></span>
+          </div>
+        </p>
+              <p class="flip-item-hours">
+          <div class="flip-digit">
+            <span class="flip-digit-next" data-digit="2"></span>
+            <span class="flip-digit-current" data-digit="3"></span>
+          </div>
+          <div class="flip-digit">
+            <span class="flip-digit-next" data-digit="2"></span>
+            <span class="flip-digit-current" data-digit="2"></span>
+          </div>
+        </p>
+              <p class="flip-item-days">
+          <div class="flip-digit">
+            <span class="flip-digit-next" data-digit="0"></span>
+            <span class="flip-digit-current" data-digit="1"></span>
+          </div>
+          <div class="flip-digit">
+            <span class="flip-digit-next" data-digit="0"></span>
+            <span class="flip-digit-current" data-digit="0"></span>
+          </div>
+        </p>
+            </div>
+          </div>
+
+          <div class="time-button">
+            <button class="button-1">
+              <a href="/product">Shop Now</a>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="square"></div>
+
+    <section id="best-product">
+      <p class="section-heading">Best Product</p>
+
+      <div class="container">
+        <div class="related-slider owl-carousel owl-theme owl-loaded owl-drag">
+          
+          
+          
+          
+          
+          
+        <div class="owl-stage-outer"><div class="owl-stage" style="transform: translate3d(-2652px, 0px, 0px); transition: 2s; width: 4642px;"><div class="owl-item cloned" style="width: 301.505px; margin-right: 30px;"><div class="product-card">
+            <div class="img-wrapper mb-20">
+              <a href="#">
+                <img src="./images/products/3.png" alt="" class="img-fluid">
+              </a>
+              <a href="">
+                <img src="./images/products/3.png" alt="" class="img-fluid hovered-img">
+              </a>
+
+              <div class="overlay">
+                <div class="icon-wrapper">
+                  <div class="tooltip-wrapper">
+                    <div onclick="openPopup()" class="icon">
+                      <i class="fa-regular fa-eye"></i>
+                    </div>
+                    <div class="my-tooltip">Quick View</div>
+                  </div>
+                  <div class="tooltip-wrapper">
+                    <div onclick="openCart()" class="icon">
+                      <i class="fa-solid fa-cart-shopping"></i>
+                    </div>
+                    <div class="my-tooltip">Add to Cart</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <a href="/product-details">
+              <h5 class="heading5">Grey Star Calathea</h5>
+            </a>
+            <div class="paragraph text-center">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            </div>
+            <h3 class="heading3">$35</h3>
+          </div></div><div class="owl-item cloned" style="width: 301.505px; margin-right: 30px;"><div class="product-card">
+            <div class="img-wrapper mb-20">
+              <a href="#">
+                <img src="./images/products/4.png" alt="" class="img-fluid">
+              </a>
+              <a href="">
+                <img src="./images/products/3.png" alt="" class="img-fluid hovered-img">
+              </a>
+
+              <div class="overlay">
+                <div class="icon-wrapper">
+                  <div class="tooltip-wrapper">
+                    <div onclick="openPopup()" class="icon">
+                      <i class="fa-regular fa-eye"></i>
+                    </div>
+                    <div class="my-tooltip">Quick View</div>
+                  </div>
+                  <div class="tooltip-wrapper">
+                    <div onclick="openCart()" class="icon">
+                      <i class="fa-solid fa-cart-shopping"></i>
+                    </div>
+                    <div class="my-tooltip">Add to Cart</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <a href="/product-details">
+              <h5 class="heading5">Echeveria Succulent</h5>
+            </a>
+            <div class="paragraph text-center">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            </div>
+            <h3 class="heading3">$49</h3>
+          </div></div><div class="owl-item cloned" style="width: 301.505px; margin-right: 30px;"><div class="product-card">
+            <div class="img-wrapper mb-20">
+              <a href="#">
+                <img src="./images/products/5.png" alt="" class="img-fluid">
+              </a>
+              <a href="">
+                <img src="./images/products/3.png" alt="" class="img-fluid hovered-img">
+              </a>
+
+              <div class="overlay">
+                <div class="icon-wrapper">
+                  <div class="tooltip-wrapper">
+                    <div onclick="openPopup()" class="icon">
+                      <i class="fa-regular fa-eye"></i>
+                    </div>
+                    <div class="my-tooltip">Quick View</div>
+                  </div>
+                  <div class="tooltip-wrapper">
+                    <div onclick="openCart()" class="icon">
+                      <i class="fa-solid fa-cart-shopping"></i>
+                    </div>
+                    <div class="my-tooltip">Add to Cart</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <a href="/product-details">
+              <h5 class="heading5">Sleeves Variable</h5>
+            </a>
+            <div class="paragraph text-center">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            </div>
+            <h3 class="heading3">$49</h3>
+          </div></div><div class="owl-item cloned" style="width: 301.505px; margin-right: 30px;"><div class="product-card">
+            <div class="img-wrapper mb-20">
+              <a href="#">
+                <img src="./images/products/6.png" alt="" class="img-fluid">
+              </a>
+              <a href="">
+                <img src="./images/products/3.png" alt="" class="img-fluid hovered-img">
+              </a>
+
+              <div class="overlay">
+                <div class="icon-wrapper">
+                  <div class="tooltip-wrapper">
+                    <div onclick="openPopup()" class="icon">
+                      <i class="fa-regular fa-eye"></i>
+                    </div>
+                    <div class="my-tooltip">Quick View</div>
+                  </div>
+                  <div class="tooltip-wrapper">
+                    <div onclick="openCart()" class="icon">
+                      <i class="fa-solid fa-cart-shopping"></i>
+                    </div>
+                    <div class="my-tooltip">Add to Cart</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <a href="/product-details">
+              <h5 class="heading5">Aliquam Furniture</h5>
+            </a>
+            <div class="paragraph text-center">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            </div>
+            <h3 class="heading3">$49</h3>
+          </div></div><div class="owl-item" style="width: 301.505px; margin-right: 30px;"><div class="product-card">
+            <div class="img-wrapper mb-20">
+              <a href="#">
+                <img src="./images/products/1.png" alt="" class="img-fluid">
+              </a>
+              <a href="">
+                <img src="./images/products/3.png" alt="" class="img-fluid hovered-img">
+              </a>
+
+              <div class="overlay">
+                <div class="icon-wrapper">
+                  <div class="tooltip-wrapper">
+                    <div onclick="openPopup()" class="icon">
+                      <i class="fa-regular fa-eye"></i>
+                    </div>
+                    <div class="my-tooltip">Quick View</div>
+                  </div>
+                  <div class="tooltip-wrapper">
+                    <div onclick="openCart()" class="icon">
+                      <i class="fa-solid fa-cart-shopping"></i>
+                    </div>
+                    <div class="my-tooltip">Add to Cart</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <a href="/product-details">
+              <h5 class="heading5">Plant Beautiful</h5>
+            </a>
+            <div class="paragraph text-center">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            </div>
+            <h3 class="heading3">$44</h3>
+          </div></div><div class="owl-item" style="width: 301.505px; margin-right: 30px;"><div class="product-card">
+            <div class="img-wrapper mb-20">
+              <a href="#">
+                <img src="./images/products/2.png" alt="" class="img-fluid">
+              </a>
+              <a href="">
+                <img src="./images/products/3.png" alt="" class="img-fluid hovered-img">
+              </a>
+
+              <div class="overlay">
+                <div class="icon-wrapper">
+                  <div class="tooltip-wrapper">
+                    <div onclick="openPopup()" class="icon">
+                      <i class="fa-regular fa-eye"></i>
+                    </div>
+                    <div class="my-tooltip">Quick View</div>
+                  </div>
+                  <div class="tooltip-wrapper">
+                    <div onclick="openCart()" class="icon">
+                      <i class="fa-solid fa-cart-shopping"></i>
+                    </div>
+                    <div class="my-tooltip">Add to Cart</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <a href="/product-details">
+              <h5 class="heading5">Freddie Calathea</h5>
+            </a>
+            <div class="paragraph text-center">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            </div>
+            <h3 class="heading3">$12</h3>
+          </div></div><div class="owl-item" style="width: 301.505px; margin-right: 30px;"><div class="product-card">
+            <div class="img-wrapper mb-20">
+              <a href="#">
+                <img src="./images/products/3.png" alt="" class="img-fluid">
+              </a>
+              <a href="">
+                <img src="./images/products/3.png" alt="" class="img-fluid hovered-img">
+              </a>
+
+              <div class="overlay">
+                <div class="icon-wrapper">
+                  <div class="tooltip-wrapper">
+                    <div onclick="openPopup()" class="icon">
+                      <i class="fa-regular fa-eye"></i>
+                    </div>
+                    <div class="my-tooltip">Quick View</div>
+                  </div>
+                  <div class="tooltip-wrapper">
+                    <div onclick="openCart()" class="icon">
+                      <i class="fa-solid fa-cart-shopping"></i>
+                    </div>
+                    <div class="my-tooltip">Add to Cart</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <a href="/product-details">
+              <h5 class="heading5">Grey Star Calathea</h5>
+            </a>
+            <div class="paragraph text-center">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            </div>
+            <h3 class="heading3">$35</h3>
+          </div></div><div class="owl-item" style="width: 301.505px; margin-right: 30px;"><div class="product-card">
+            <div class="img-wrapper mb-20">
+              <a href="#">
+                <img src="./images/products/4.png" alt="" class="img-fluid">
+              </a>
+              <a href="">
+                <img src="./images/products/3.png" alt="" class="img-fluid hovered-img">
+              </a>
+
+              <div class="overlay">
+                <div class="icon-wrapper">
+                  <div class="tooltip-wrapper">
+                    <div onclick="openPopup()" class="icon">
+                      <i class="fa-regular fa-eye"></i>
+                    </div>
+                    <div class="my-tooltip">Quick View</div>
+                  </div>
+                  <div class="tooltip-wrapper">
+                    <div onclick="openCart()" class="icon">
+                      <i class="fa-solid fa-cart-shopping"></i>
+                    </div>
+                    <div class="my-tooltip">Add to Cart</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <a href="/product-details">
+              <h5 class="heading5">Echeveria Succulent</h5>
+            </a>
+            <div class="paragraph text-center">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            </div>
+            <h3 class="heading3">$49</h3>
+          </div></div><div class="owl-item active" style="width: 301.505px; margin-right: 30px;"><div class="product-card">
+            <div class="img-wrapper mb-20">
+              <a href="#">
+                <img src="./images/products/5.png" alt="" class="img-fluid">
+              </a>
+              <a href="">
+                <img src="./images/products/3.png" alt="" class="img-fluid hovered-img">
+              </a>
+
+              <div class="overlay">
+                <div class="icon-wrapper">
+                  <div class="tooltip-wrapper">
+                    <div onclick="openPopup()" class="icon">
+                      <i class="fa-regular fa-eye"></i>
+                    </div>
+                    <div class="my-tooltip">Quick View</div>
+                  </div>
+                  <div class="tooltip-wrapper">
+                    <div onclick="openCart()" class="icon">
+                      <i class="fa-solid fa-cart-shopping"></i>
+                    </div>
+                    <div class="my-tooltip">Add to Cart</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <a href="/product-details">
+              <h5 class="heading5">Sleeves Variable</h5>
+            </a>
+            <div class="paragraph text-center">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            </div>
+            <h3 class="heading3">$49</h3>
+          </div></div><div class="owl-item active" style="width: 301.505px; margin-right: 30px;"><div class="product-card">
+            <div class="img-wrapper mb-20">
+              <a href="#">
+                <img src="./images/products/6.png" alt="" class="img-fluid">
+              </a>
+              <a href="">
+                <img src="./images/products/3.png" alt="" class="img-fluid hovered-img">
+              </a>
+
+              <div class="overlay">
+                <div class="icon-wrapper">
+                  <div class="tooltip-wrapper">
+                    <div onclick="openPopup()" class="icon">
+                      <i class="fa-regular fa-eye"></i>
+                    </div>
+                    <div class="my-tooltip">Quick View</div>
+                  </div>
+                  <div class="tooltip-wrapper">
+                    <div onclick="openCart()" class="icon">
+                      <i class="fa-solid fa-cart-shopping"></i>
+                    </div>
+                    <div class="my-tooltip">Add to Cart</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <a href="/product-details">
+              <h5 class="heading5">Aliquam Furniture</h5>
+            </a>
+            <div class="paragraph text-center">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            </div>
+            <h3 class="heading3">$49</h3>
+          </div></div><div class="owl-item cloned active" style="width: 301.505px; margin-right: 30px;"><div class="product-card">
+            <div class="img-wrapper mb-20">
+              <a href="#">
+                <img src="./images/products/1.png" alt="" class="img-fluid">
+              </a>
+              <a href="">
+                <img src="./images/products/3.png" alt="" class="img-fluid hovered-img">
+              </a>
+
+              <div class="overlay">
+                <div class="icon-wrapper">
+                  <div class="tooltip-wrapper">
+                    <div onclick="openPopup()" class="icon">
+                      <i class="fa-regular fa-eye"></i>
+                    </div>
+                    <div class="my-tooltip">Quick View</div>
+                  </div>
+                  <div class="tooltip-wrapper">
+                    <div onclick="openCart()" class="icon">
+                      <i class="fa-solid fa-cart-shopping"></i>
+                    </div>
+                    <div class="my-tooltip">Add to Cart</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <a href="/product-details">
+              <h5 class="heading5">Plant Beautiful</h5>
+            </a>
+            <div class="paragraph text-center">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            </div>
+            <h3 class="heading3">$44</h3>
+          </div></div><div class="owl-item cloned active" style="width: 301.505px; margin-right: 30px;"><div class="product-card">
+            <div class="img-wrapper mb-20">
+              <a href="#">
+                <img src="./images/products/2.png" alt="" class="img-fluid">
+              </a>
+              <a href="">
+                <img src="./images/products/3.png" alt="" class="img-fluid hovered-img">
+              </a>
+
+              <div class="overlay">
+                <div class="icon-wrapper">
+                  <div class="tooltip-wrapper">
+                    <div onclick="openPopup()" class="icon">
+                      <i class="fa-regular fa-eye"></i>
+                    </div>
+                    <div class="my-tooltip">Quick View</div>
+                  </div>
+                  <div class="tooltip-wrapper">
+                    <div onclick="openCart()" class="icon">
+                      <i class="fa-solid fa-cart-shopping"></i>
+                    </div>
+                    <div class="my-tooltip">Add to Cart</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <a href="/product-details">
+              <h5 class="heading5">Freddie Calathea</h5>
+            </a>
+            <div class="paragraph text-center">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            </div>
+            <h3 class="heading3">$12</h3>
+          </div></div><div class="owl-item cloned" style="width: 301.505px; margin-right: 30px;"><div class="product-card">
+            <div class="img-wrapper mb-20">
+              <a href="#">
+                <img src="./images/products/3.png" alt="" class="img-fluid">
+              </a>
+              <a href="">
+                <img src="./images/products/3.png" alt="" class="img-fluid hovered-img">
+              </a>
+
+              <div class="overlay">
+                <div class="icon-wrapper">
+                  <div class="tooltip-wrapper">
+                    <div onclick="openPopup()" class="icon">
+                      <i class="fa-regular fa-eye"></i>
+                    </div>
+                    <div class="my-tooltip">Quick View</div>
+                  </div>
+                  <div class="tooltip-wrapper">
+                    <div onclick="openCart()" class="icon">
+                      <i class="fa-solid fa-cart-shopping"></i>
+                    </div>
+                    <div class="my-tooltip">Add to Cart</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <a href="/product-details">
+              <h5 class="heading5">Grey Star Calathea</h5>
+            </a>
+            <div class="paragraph text-center">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            </div>
+            <h3 class="heading3">$35</h3>
+          </div></div><div class="owl-item cloned" style="width: 301.505px; margin-right: 30px;"><div class="product-card">
+            <div class="img-wrapper mb-20">
+              <a href="#">
+                <img src="./images/products/4.png" alt="" class="img-fluid">
+              </a>
+              <a href="">
+                <img src="./images/products/3.png" alt="" class="img-fluid hovered-img">
+              </a>
+
+              <div class="overlay">
+                <div class="icon-wrapper">
+                  <div class="tooltip-wrapper">
+                    <div onclick="openPopup()" class="icon">
+                      <i class="fa-regular fa-eye"></i>
+                    </div>
+                    <div class="my-tooltip">Quick View</div>
+                  </div>
+                  <div class="tooltip-wrapper">
+                    <div onclick="openCart()" class="icon">
+                      <i class="fa-solid fa-cart-shopping"></i>
+                    </div>
+                    <div class="my-tooltip">Add to Cart</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <a href="/product-details">
+              <h5 class="heading5">Echeveria Succulent</h5>
+            </a>
+            <div class="paragraph text-center">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            </div>
+            <h3 class="heading3">$49</h3>
+          </div></div></div></div><div class="owl-nav"><button type="button" role="presentation" class="owl-prev"><span aria-label="Previous">‹</span></button><button type="button" role="presentation" class="owl-next"><span aria-label="Next">›</span></button></div><div class="owl-dots disabled"></div></div>
+      </div>
+    </section>
+
+    <section id="subscribe">
+      <div class="subscribe-body">
+        <div class="join-newsletter">
+          <div class="join-newsletter-text">
+            <p class="section-sub-heading">
+              Join to Our Newsletter For More Info
+            </p>
+            <p class="heading-6">
+              Contrary to popular belief, Lorem Ipsum is not simply
+            </p>
+            <div class="subscribe-input">
+              <input type="text" placeholder="Enter your email...">
+              <button class="button-1">
+                <a href="/">Subscribe</a>
+              </button>
+            </div>
+          </div>
+        </div>
+        <a href="https://www.instagram.com/" target="_blank" class="first-image">
+          <div>
+            <img src="./images/home/subscribe/first-image.png" class="img-bg" alt="">
+          </div>
+          <img src="./images/home/subscribe/insta.png" class="instagram-logo" alt="">
+          <div class="instagram-overlay"></div>
+        </a>
+        <a href="https://www.instagram.com/" target="_blank" class="second-image">
+          <div>
+            <img src="./images/home/subscribe/second-image.png" class="img-bg" alt="">
+          </div>
+          <img src="./images/home/subscribe/insta.png" class="instagram-logo" alt="">
+          <div class="instagram-overlay"></div>
+        </a>
+        <a href="https://www.instagram.com/" target="_blank" class="third-image">
+          <div>
+            <img src="./images/home/subscribe/third-image.png" class="img-bg" alt="">
+          </div>
+          <img src="./images/home/subscribe/insta.png" class="instagram-logo" alt="">
+          <div class="instagram-overlay"></div>
+        </a>
+        <a href="https://www.instagram.com/" target="_blank" class="fourth-image">
+          <div>
+            <img src="./images/home/subscribe/fourth-image.png" class="img-bg" alt="">
+          </div>
+          <img src="./images/home/subscribe/insta.png" class="instagram-logo" alt="">
+          <div class="instagram-overlay"></div>
+        </a>
+        <a href="https://www.instagram.com/" target="_blank" class="fifth-image">
+          <div>
+            <img src="./images/home/subscribe/fifth-image.png" class="img-bg" alt="">
+          </div>
+          <img src="./images/home/subscribe/insta.png" class="instagram-logo" alt="">
+          <div class="instagram-overlay"></div>
+        </a>
+      </div>
+    </section>
+
+    <div class="square"></div>
+
+    <section id="top-rated-product">
+      <p class="section-heading">Top Rated Products</p>
+
+      <div class="top-card-body container">
+        <div class="top-card-row">
+          <div class="top-card">
+            <div class="img-wrapper mb-20">
+              <a href="#">
+                <img src="./images/home/top rated product/double.png" alt="" class="img-fluid">
+              </a>
+              <a href="#">
+                <img src="./images/products/3.png" alt="" class="img-fluid hovered-img">
+              </a>
+              <div class="overlay"></div>
+            </div>
+
+            <div class="top-card-text">
+              <div class="top-card-star">
+                <i class="fa-sharp fa-solid fa-star"></i>
+                <i class="fa-sharp fa-solid fa-star"></i>
+                <i class="fa-sharp fa-solid fa-star"></i>
+                <i class="fa-sharp fa-solid fa-star"></i>
+                <i class="fa-sharp fa-solid fa-star"></i>
+              </div>
+              <p class="card-name">
+                <a href="/product-details">Double Strap</a>
+              </p>
+              <p class="card-price">
+                $99.00- <span class="text-decoration-line-through">$79.20</span>
+              </p>
+              <div class="top-card-icon">
+                <a href="#"><div class="card-button mr-15">
+                    <i class="fa-regular fa-heart"></i></div></a>
+                <div onclick="openCart()" class="card-button mr-15">
+                  <i class="fi fi-rr-shopping-bag"></i>
+                </div>
+                <div onclick="openPopup()" class="card-button">
+                  <i class="fi fi-rr-eye"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="top-card">
+            <div class="img-wrapper mb-20">
+              <a href="#">
+                <img src="./images/home/top rated product/eled.png" alt="" class="img-fluid">
+              </a>
+              <a href="#">
+                <img src="./images/products/6.png" alt="" class="img-fluid hovered-img">
+              </a>
+              <div class="overlay"></div>
+            </div>
+
+            <div class="top-card-text">
+              <div class="top-card-star">
+                <i class="fa-sharp fa-solid fa-star"></i>
+                <i class="fa-sharp fa-solid fa-star"></i>
+                <i class="fa-sharp fa-solid fa-star"></i>
+                <i class="fa-sharp fa-solid fa-star"></i>
+                <i class="fa-sharp fa-solid fa-star"></i>
+              </div>
+              <p class="card-name">
+                <a href="/product-details"> Eled Doming </a>
+              </p>
+              <p class="card-price">
+                $99.00- <span class="text-decoration-line-through">$79.20</span>
+              </p>
+              <div class="top-card-icon">
+                <a href="#"><div class="card-button mr-15">
+                    <i class="fa-regular fa-heart"></i></div></a>
+                <div onclick="openCart()" class="card-button mr-15">
+                  <i class="fi fi-rr-shopping-bag"></i>
+                </div>
+                <div onclick="openPopup()" class="card-button">
+                  <i class="fi fi-rr-eye"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="top-card">
+            <div class="img-wrapper mb-20">
+              <a href="#">
+                <img src="./images/home/top rated product/fringilla.png" alt="" class="img-fluid">
+              </a>
+              <a href="#">
+                <img src="./images/products/6.png" alt="" class="img-fluid hovered-img">
+              </a>
+              <div class="overlay"></div>
+            </div>
+
+            <div class="top-card-text">
+              <div class="top-card-star">
+                <i class="fa-sharp fa-solid fa-star"></i>
+                <i class="fa-sharp fa-solid fa-star"></i>
+                <i class="fa-sharp fa-solid fa-star"></i>
+                <i class="fa-sharp fa-solid fa-star"></i>
+                <i class="fa-sharp fa-solid fa-star"></i>
+              </div>
+              <p class="card-name">
+                <a href="/product-details"> Grey Calathea </a>
+              </p>
+              <p class="card-price">
+                $99.00- <span class="text-decoration-line-through">$79.20</span>
+              </p>
+              <div class="top-card-icon">
+                <a href="#"><div class="card-button mr-15">
+                    <i class="fa-regular fa-heart"></i></div></a>
+                <div onclick="openCart()" class="card-button mr-15">
+                  <i class="fi fi-rr-shopping-bag"></i>
+                </div>
+                <div onclick="openPopup()" class="card-button">
+                  <i class="fi fi-rr-eye"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="top-card">
+            <div class="img-wrapper mb-20">
+              <a href="#">
+                <img src="./images/home/top rated product/sleeves.png" alt="" class="img-fluid">
+              </a>
+              <a href="#">
+                <img src="./images/products/1.png" alt="" class="img-fluid hovered-img">
+              </a>
+              <div class="overlay"></div>
+            </div>
+
+            <div class="top-card-text">
+              <div class="top-card-star">
+                <i class="fa-sharp fa-solid fa-star"></i>
+                <i class="fa-sharp fa-solid fa-star"></i>
+                <i class="fa-sharp fa-solid fa-star"></i>
+                <i class="fa-sharp fa-solid fa-star"></i>
+                <i class="fa-sharp fa-solid fa-star"></i>
+              </div>
+              <p class="card-name">
+                <a href="/product-details">Fringilla Augue</a>
+              </p>
+              <p class="card-price">
+                $99.00- <span class="text-decoration-line-through">$79.20</span>
+              </p>
+              <div class="top-card-icon">
+                <a href="#"><div class="card-button mr-15">
+                    <i class="fa-regular fa-heart"></i></div></a>
+                <div onclick="openCart()" class="card-button mr-15">
+                  <i class="fi fi-rr-shopping-bag"></i>
+                </div>
+                <div onclick="openPopup()" class="card-button">
+                  <i class="fi fi-rr-eye"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="top-card">
+            <div class="img-wrapper mb-20">
+              <a href="#">
+                <img src="./images/home/top rated product/plant.png" alt="" class="img-fluid">
+              </a>
+              <a href="#">
+                <img src="./images/products/4.png" alt="" class="img-fluid hovered-img">
+              </a>
+              <div class="overlay"></div>
+            </div>
+
+            <div class="top-card-text">
+              <div class="top-card-star">
+                <i class="fa-sharp fa-solid fa-star"></i>
+                <i class="fa-sharp fa-solid fa-star"></i>
+                <i class="fa-sharp fa-solid fa-star"></i>
+                <i class="fa-sharp fa-solid fa-star"></i>
+                <i class="fa-sharp fa-solid fa-star"></i>
+              </div>
+              <p class="card-name">
+                <a href="/product-details"> Sleeves Variable </a>
+              </p>
+
+              <p class="card-price">
+                $99.00- <span class="text-decoration-line-through">$79.20</span>
+              </p>
+              <div class="top-card-icon">
+                <a href="#"><div class="card-button mr-15">
+                    <i class="fa-regular fa-heart"></i></div></a>
+                <div onclick="openCart()" class="card-button mr-15">
+                  <i class="fi fi-rr-shopping-bag"></i>
+                </div>
+                <div onclick="openPopup()" class="card-button">
+                  <i class="fi fi-rr-eye"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="top-card">
+            <div class="img-wrapper mb-20">
+              <a href="#">
+                <img src="./images/home/top rated product/fringilla_2.png" alt="" class="img-fluid">
+              </a>
+              <a href="#">
+                <img src="./images/products/7.png" alt="" class="img-fluid hovered-img">
+              </a>
+              <div class="overlay"></div>
+            </div>
+
+            <div class="top-card-text">
+              <div class="top-card-star">
+                <i class="fa-sharp fa-solid fa-star"></i>
+                <i class="fa-sharp fa-solid fa-star"></i>
+                <i class="fa-sharp fa-solid fa-star"></i>
+                <i class="fa-sharp fa-solid fa-star"></i>
+                <i class="fa-sharp fa-solid fa-star"></i>
+              </div>
+              <p class="card-name">
+                <a href="/product-details">Plant Beautiful</a>
+              </p>
+              <p class="card-price">
+                $99.00- <span class="text-decoration-line-through">$79.20</span>
+              </p>
+              <div class="top-card-icon">
+                <a href="#"><div class="card-button mr-15">
+                    <i class="fa-regular fa-heart"></i></div></a>
+                <div onclick="openCart()" class="card-button mr-15">
+                  <i class="fi fi-rr-shopping-bag"></i>
+                </div>
+                <div onclick="openPopup()" class="card-button">
+                  <i class="fi fi-rr-eye"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="square"></div>
+
+    <section id="article">
+      <p class="section-heading">Read Our Article</p>
+
+      <div class="container article-card-body">
+        <div class="article-card">
+          <p class="heading-7">February 15,2023</p>
+          <a class="heading-8" href="/blog">House More Beautiful</a>
+          <p class="article-details">
+            There or are many the variations of passages of Lorem Ipsum or
+            available, but the majority have but the majority have suffered
+          </p>
+          <div class="article-writer-info">
+            <img class="rounded-circle h-100" src="./images/home/article/person-1.png" alt="">
+            <p>
+              <span class="article-name">Mr. Onsequat</span> <br>
+              <span class="article-designation">Vesoz Admin</span>
+            </p>
+          </div>
+          <div class="article-img mt-30">
+            <img src="./images/home/article/house-beautiful.png" alt="">
+          </div>
+        </div>
+        <div class="article-card">
+          <p class="heading-7">February 10, 2023</p>
+          <a class="heading-8" href="/blog">Plants Help Make Your House</a>
+          <p class="article-details">
+            There or are many the variations of passages of Lorem Ipsum or
+            available, but the majority have but the majority have suffered
+          </p>
+          <div class="article-writer-info">
+            <img class="rounded-circle h-100" src="./images/home/article/person-2.png" alt="">
+            <p>
+              <span class="article-name">Mr. Onsequat</span> <br>
+              <span class="article-designation">Vesoz Admin</span>
+            </p>
+          </div>
+          <div class="article-img mt-30">
+            <img src="./images/home/article/plants-help.png" alt="">
+          </div>
+        </div>
+        <div class="article-card">
+          <p class="heading-7">February 20,2023</p>
+          <a class="heading-8" href="/blog">We Know That Buying Cars</a>
+          <p class="article-details">
+            There or are many the variations of passages of Lorem Ipsum or
+            available, but the majority have but the majority have suffered
+          </p>
+          <div class="article-writer-info">
+            <img class="rounded-circle h-100" src="./images/home/article/person-3.png" alt="">
+            <p>
+              <span class="article-name">Mr. Onsequat</span> <br>
+              <span class="article-designation">Vesoz Admin</span>
+            </p>
+          </div>
+          <div class="article-img mt-30">
+            <img src="./images/home/article/buying-cars.png" alt="">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="square"></div>
+
+    <section id="contact">
+      <div class="container">
+        <div class="contact-cards">
+          <div class="contact-card">
+            <div class="contact-card-body">
+              <img src="./images/home/contact/truck.png" alt="">
+              <div class="contact-card-text">
+                <p class="contact-head">Free Shipping Order</p>
+                <p class="contact-text">On orders over $100</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-card-body">
+              <img src="./images/home/contact/gift-card.png" alt="">
+              <div class="contact-card-text">
+                <p class="contact-head">Special Gift Card</p>
+                <p class="contact-text">The perfect gift idea</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-card-body">
+              <img src="./images/home/contact/return-exchange.png" alt="">
+              <div class="contact-card-text">
+                <p class="contact-head">Return &amp; Exchange</p>
+                <p class="contact-text">Free return within 3 days</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-card border-0">
+            <div class="contact-card-body">
+              <img src="./images/home/contact/support.png" alt="">
+              <div class="contact-card-text">
+                <p class="contact-head">Support 24 / 7</p>
+                <p class="contact-text">Customer Support</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer section Start -->
+    <section id="footer">
+      <!-- Section padding -->
+      <div class="square"></div>
+
+      <div class="container">
+        <div class="row">
+          <div class="col-md-8 col-lg-4">
+            <div class="logo mb-30">
+              <img src="./images/footer/logo.png" alt="" class="img-fluid">
+            </div>
+
+            <div class="paragraph mb-20">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec sed
+              nulla eu dui suscipit ultricies. Mauris vestibulum volutpat nisl
+              vel cursus. Cras finibus nec mauris tincidunt condimentum.
+            </div>
+
+            <div class="social-links">
+              <a href="https://facebook.com/"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="https://twitter.com/"><i class="fa-brands fa-twitter"></i></a>
+              <a href="https://instagram.com/"><i class="fa-brands fa-instagram"></i></a>
+              <a href="https://linkedin.com/"><i class="fa-brands fa-linkedin-in"></i></a>
+            </div>
+          </div>
+          <div class="col-md-4 col-lg-2">
+            <h3 class="heading3">Link</h3>
+
+            <ul>
+              <li><a href="home.html">Home</a></li>
+              <li><a href="/about-us">About Us</a></li>
+              <li><a href="/product">Products</a></li>
+              <li><a href="contact-us.html">Contact Us</a></li>
+              <li><a href="/blog">Blog</a></li>
+            </ul>
+          </div>
+          <div class="col-md-8 col-lg-3">
+            <h3 class="heading3">Get In Touch</h3>
+            <ul class="addresses">
+              <li>
+                <a href="#">
+                  <i class="fa-solid fa-phone-volume"></i> 00440012345678
+                </a>
+              </li>
+              <li>
+                <a href="#">
+                  <i class="fa-solid fa-envelope"></i> examlple@example.com
+                </a>
+              </li>
+              <li>
+                <a href="#">
+                  <i class="fa-solid fa-map-location-dot"></i> 29 Washington Pl,
+                  New York, NY 10003, USA
+                </a>
+              </li>
+            </ul>
+          </div>
+          <div class="col-md-4 col-lg-3">
+            <h3 class="heading3">Other Links</h3>
+
+            <ul>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Terms &amp; Conditions</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section padding -->
+      <div class="square"></div>
+
+      <div class="divider"></div>
+
+      <div class="container copyright">
+        <div class="d-flex py-3 justify-content-between align-items-center">
+          <div class="paragraph">Copyright &amp; Design by SolPlant-2023</div>
+
+          <div class="d-flex">
+            <div class="card-wrapper">
+              <img src="./images/footer/1.png" class="img-fluid" alt="">
+            </div>
+            <div class="card-wrapper">
+              <img src="./images/footer/2.png" class="img-fluid" alt="">
+            </div>
+            <div class="card-wrapper">
+              <img src="./images/footer/3.png" class="img-fluid" alt="">
+            </div>
+            <div class="card-wrapper">
+              <img src="./images/footer/4.png" class="img-fluid" alt="">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Footer section End -->
+
+    <!-- Product short details popup start -->
+    <div id="popup-overlay">
+      <div class="popup d-flex">
+        <div class="img-wrapper">
+          <img src="./images/popup/1.png" alt="" class="img-fluid">
+        </div>
+        <div onclick="closePopup()" class="close">
+          <i class="fa-sharp fa-regular fa-circle-xmark"></i>
+        </div>
+        <div class="content">
+          <h3 class="heading3">Aliquam vel</h3>
+          <div class="price d-flex mb-20">
+            <span class="line-through">$12</span>
+
+            <span>$10</span>
+          </div>
+
+          <div class="paragraph">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec sed
+            nulla eu dui suscipit ultricies. Mauris vestibulum volutpat nisl vel
+            cursus. Cras finibus nec mauris tincidunt condimentum. Cras vel
+            interdum arcu.
+          </div>
+
+          <div class="rating d-flex">
+            <span><i class="fa-solid fa-star"></i></span>
+            <span><i class="fa-solid fa-star"></i></span>
+            <span><i class="fa-solid fa-star"></i></span>
+            <span><i class="fa-solid fa-star"></i></span>
+            <span><i class="fa-solid fa-star"></i></span>
+          </div>
+
+          <h4 class="heading4 mb-30">Category : Small Plant</h4>
+
+          <div class="d-flex quantity-wrapper align-items-center">
+            <h4 class="heading">Quantity</h4>
+            <div class="d-flex quantity">
+              <span class="quantity-down"><i class="fa-solid fa-minus"></i></span>
+              <input type="number" min="1" max="100" step="1" value="1" readonly="">
+              <span class="quantity-up"><i class="fa-solid fa-plus"></i></span>
+            </div>
+          </div>
+
+          <a href="/cart">
+            <button class="button-1 mt-30">Add to cart</button>
+          </a>
+        </div>
+
+        <div onclick="closePopup()" class="overlay-popup-bg"></div>
+      </div>
+    </div>
+    <!-- Product short details popup end -->
+
+    <!-- Cart Sidebar -->
+    <div class="header-cart-wrap" id="headerCartWrap">
+      <div onclick="closeCart()" class="cart-overlay"></div>
+
+      <div class="cart-list">
+        <div class="title">
+          <h3 class="heading3">Shopping Cart</h3>
+          <button onclick="closeCart()" class="cart-close">
+            <i class="fa-regular fa-circle-xmark"></i>
+          </button>
+        </div>
+        <ul>
+          <li>
+            <a href="shop-details.html">
+              <div class="part-img">
+                <img src="images/products/1.png" alt="Image">
+              </div>
+              <div class="part-txt">
+                <span class="heading5">Diamond wedding ring</span>
+                <span>1 <i class="fa-solid fa-xmark"></i> $5.00</span>
+              </div>
+            </a>
+            <button class="delete-btn">
+              <i class="fa-solid fa-trash-can"></i>
+            </button>
+          </li>
+          <li>
+            <a href="shop-details.html">
+              <div class="part-img">
+                <img src="images/products/2.png" alt="Image">
+              </div>
+              <div class="part-txt">
+                <span class="heading5">Living Summer Chair</span>
+                <span>1 <i class="fa-solid fa-xmark"></i> $5.00</span>
+              </div>
+            </a>
+            <button class="delete-btn">
+              <i class="fa-solid fa-trash-can"></i>
+            </button>
+          </li>
+          <li>
+            <a href="shop-details.html">
+              <div class="part-img">
+                <img src="images/products/3.png" alt="Image">
+              </div>
+              <div class="part-txt">
+                <span class="heading5">Wireless Headphone</span>
+                <span>1 <i class="fa-solid fa-xmark"></i> $5.00</span>
+              </div>
+            </a>
+            <button class="delete-btn">
+              <i class="fa-solid fa-trash-can"></i>
+            </button>
+          </li>
+        </ul>
+        <div class="total">
+          <p>Subtotal: <span>$15:00</span></p>
+        </div>
+        <div class="btn-box">
+          <a class="button-1" href="/cart">Checkout</a>
+        </div>
+      </div>
+    </div>
+    <!-- Cart Sidebar -->
+    <!-- Right Sidebar-Bar Toggler -->
+    <div onclick="openCart()" class="side_cart">
+      <div class="top-1">
+        <div class="top-items-number">
+          <i class="fa-sharp fa-solid fa-bag-shopping"></i>
+          <p class="paragraph-2">3 Items</p>
+        </div>
+        <div class="top-item-dollar">
+          <p class="paragraph-2">$15</p>
+        </div>
+      </div>
+    </div>
+    <!-- Right Sidebar-Bar Toggler -->
+
+    <script src="./js/scrollUp.min.js"></script>
+    <script src="js/isotope.pkgd.min.js"></script>
+    <script src="./js/owl.min.js"></script>
+    <script src="./js/main.js"></script><a id="scrollUp" href="#top" style="position: fixed; z-index: 2147483647; display: none;"> </a>
+
+    <script>
+      // init Isotope
+      var $grid1 = $(".arrival-card-body").isotope({
+        filter: ".top-rated-list",
+      });
+      // filter items on button click
+      $(".arrival-head-list").on("click", "p", function () {
+        var filterValue = $(this).attr("data-filter");
+        $grid1.isotope({ filter: filterValue });
+      });
+
+      var $grid2 = $(".best-card-body").isotope({
+        filter: ".all",
+      });
+      // filter items on button click
+      $(".best-head-list").on("click", "p", function () {
+        var filterValue = $(this).attr("data-filter");
+        $grid2.isotope({ filter: filterValue });
+      });
+    </script>
+
+    <script>
+      $(".flip-demo").on("done", function () {});
+      $(".flip-demo").on(
+        'before<a href="https://www.jqueryscript.net/tags.php?/Flip/">Flip</a>ping',
+        function (e, data) {
+          console.log("beforeFlipping:", data);
+        }
+      );
+      $(".flip-demo").on("afterFlipping", function (e, data) {
+        console.log("afterFlipping:", data);
+      });
+    </script>
+
+    <script>
+      var $grid = $(".item-details").isotope({
+        layoutMode: "fitRows",
+      });
+      $(".filters-button-group").on("click", "button", function () {
+        var filterValue = $(this).attr("data-filter");
+        $grid.isotope({ filter: filterValue });
+        $(".filters-button-group button").removeClass("active");
+        $(this).addClass("active");
+      });
+    </script>
+  
+
+</body>
+
+
+</body>
+</html>
